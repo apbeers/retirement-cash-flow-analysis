@@ -10,7 +10,7 @@
   "devDependencies": {
     "fast-check": "^4.6.0",
     "jsdom": "^28.1.0",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.6"
   },
   "dependencies": {
     "xlsx": "^0.18.5"
